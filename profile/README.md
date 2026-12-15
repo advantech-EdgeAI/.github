@@ -16,11 +16,17 @@ Each project helps you build smart applications at the edge:
 
 - [**AMR DevKit**](https://github.com/advantech-EdgeAI/AMR_DevKit): A ready-to-use hardware and software package for autonomous mobile robots on the MIC-732-AO (NVIDIA Jetson AGX Orin). It comes with pre-configured ROS 2 drivers for GMSL depth cameras, 2D LiDAR, and fisheye cameras. With a few commands, your sensors and coordinate system are ready for SLAM and navigation.
 
-- [**AI NVR**](https://github.com/advantech-EdgeAI/AI_NVR): A video analytics application built on NVIDIA Metropolis Microservices for Jetson. It includes object detection, face recognition, and tools such as the Video Storage Toolkit (VST).
-
 ### Powered by MIC-AI 📦
 
-All services are optimized for the MIC-AI series, our compact, industrial-grade edge AI systems. From factory to smart city video analytics, Advantech Solution Pilot and MIC-AI give you the performance and flexibility you need at the edge.
+All services are optimized for the MIC-AI series, our compact, industrial-grade edge AI systems built on NVIDIA Jetson Orin and Thor. From factory to smart city video analytics, Advantech Solution Pilot and MIC-AI give you the performance and flexibility you need at the edge.
+
+Set up your MIC-AI system with these resources:
+
+- [**MIC-AI**](https://github.com/advantech-EdgeAI/MIC-AI): The home of the MIC-AI series. The [wiki](https://github.com/advantech-EdgeAI/MIC-AI/wiki) has BSPs, reflashing SOPs, and release notes. The [FAQ](https://github.com/advantech-EdgeAI/MIC-AI/issues?q=is%3Aissue+label%3AFAQ) answers common questions.
+
+- [**Camera Driver Installer**](https://github.com/advantech-EdgeAI/MIC-AI-camera-installer): A desktop app that installs the right camera driver for your system. It detects your board and JetPack version, lists only the drivers that match, then downloads, verifies, and installs the one you pick. It also works over SSH with a text menu.
+
+- [**Camera Drivers**](https://github.com/advantech-EdgeAI/MIC-AI-camera-driver): The download center for MIC-AI camera drivers. It has an auto-install script for the command line, and all driver packages are on its Releases page.
 
 > [!TIP]
 > Want to get the latest news and updates? [Subscribe to our newsletter](https://subscribe.advantechsae.online/)
